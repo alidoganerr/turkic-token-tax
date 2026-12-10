@@ -1,0 +1,14 @@
+[
+  {"id": "o200k", "label": "GPT-4o", "kind": "tiktoken", "source": "o200k_base"},
+  {"id": "cl100k", "label": "GPT-4", "kind": "tiktoken", "source": "cl100k_base"},
+  {"id": "claude", "label": "Claude", "kind": "anthropic", "source": "claude-opus-5-5"},
+  {"id": "gemini", "label": "Gemini", "kind": "gemini", "source": "gemini-3.8-flash"},
+  {"id": "gemma3", "label": "Gemma 3", "kind": "hf", "source": "unsloth/gemma-3-27b-it"},
+  {"id": "llama3", "label": "Llama 3", "kind": "hf", "source": "unsloth/Llama-3.3-70B-Instruct"},
+  {"id": "qwen3", "label": "Qwen3", "kind": "hf", "source": "Qwen/Qwen3-8B"},
+  {"id": "deepseek", "label": "DeepSeek-V3", "kind": "hf", "source": "deepseek-ai/DeepSeek-V3"},
+  {"id": "mistral", "label": "Mistral", "kind": "hf", "source": "unsloth/Mistral-Small-3.2-24B-Instruct-2506"},
+  {"id": "glm", "label": "GLM-4.6", "kind": "hf", "source": "zai-org/GLM-4.6"},
+  {"id": "kumru", "label": "Kumru", "kind": "hf", "source": "vngrs-ai/Kumru-2B", "turkish_only": true},
+  {"id": "cosmos", "label": "Cosmos", "kind": "hf", "source": "ytu-ce-cosmos/turkish-gpt2-large", "turkish_only": true}
+]

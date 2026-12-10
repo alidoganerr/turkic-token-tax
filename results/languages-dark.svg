@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 806" width="720" height="806" role="img" aria-label="Extra tokens compared with English, GPT-4o tokenizer" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="0" y="18" font-size="15" font-weight="600" fill="#efefef">Extra tokens compared with English, GPT-4o tokenizer</text>
+<text x="0" y="38" font-size="12" fill="#9c9c9c">The same 1,012 FLORES-200 sentences in each language. Turkic languages in colour.</text>
+<line x1="150.0" y1="54" x2="150.0" y2="760" stroke="#3a3a3a" stroke-width="1"/>
+<text x="150.0" y="776" font-size="11" text-anchor="middle" fill="#9c9c9c">same as English</text>
+<line x1="276.5" y1="54" x2="276.5" y2="760" stroke="#3a3a3a" stroke-width="1"/>
+<text x="276.5" y="776" font-size="11" text-anchor="middle" fill="#9c9c9c">+50%</text>
+<line x1="403.0" y1="54" x2="403.0" y2="760" stroke="#3a3a3a" stroke-width="1"/>
+<text x="403.0" y="776" font-size="11" text-anchor="middle" fill="#9c9c9c">+100%</text>
+<line x1="529.5" y1="54" x2="529.5" y2="760" stroke="#3a3a3a" stroke-width="1"/>
+<text x="529.5" y="776" font-size="11" text-anchor="middle" fill="#9c9c9c">+150%</text>
+<line x1="656.0" y1="54" x2="656.0" y2="760" stroke="#3a3a3a" stroke-width="1"/>
+<text x="656.0" y="776" font-size="11" text-anchor="middle" fill="#9c9c9c">+200%</text>
+<text x="140" y="75.5" font-size="12.5" text-anchor="end" fill="#efefef" font-weight="600">Uyghur</text>
+<path d="M150.0 63.0h380.2a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-380.2z" fill="#338ced"><title>Uyghur: +152%</title></path>
+<text x="540.2" y="75.5" font-size="12" text-anchor="start" fill="#efefef" font-weight="600">+152%</text>
+<text x="140" y="101.5" font-size="12.5" text-anchor="end" fill="#efefef">Greek</text>
+<path d="M150.0 89.0h282.6a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-282.6z" fill="#5e5e5e"><title>Greek: +113%</title></path>
+<text x="442.6" y="101.5" font-size="12" text-anchor="start" fill="#efefef">+113%</text>
+<text x="140" y="127.5" font-size="12.5" text-anchor="end" fill="#efefef" font-weight="600">South Azerbaijani</text>
+<path d="M150.0 115.0h211.7a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-211.7z" fill="#338ced"><title>South Azerbaijani: +85%</title></path>
+<text x="371.7" y="127.5" font-size="12" text-anchor="start" fill="#efefef" font-weight="600">+85%</text>
+<text x="140" y="153.5" font-size="12.5" text-anchor="end" fill="#efefef">Hungarian</text>
+<path d="M150.0 141.0h197.4a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-197.4z" fill="#5e5e5e"><title>Hungarian: +80%</title></path>
+<text x="357.4" y="153.5" font-size="12" text-anchor="start" fill="#efefef">+80%</text>
+<text x="140" y="179.5" font-size="12.5" text-anchor="end" fill="#efefef" font-weight="600">Uzbek</text>
+<path d="M150.0 167.0h192.3a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-192.3z" fill="#338ced"><title>Uzbek: +78%</title></path>
+<text x="352.3" y="179.5" font-size="12" text-anchor="start" fill="#efefef" font-weight="600">+78%</text>
+<text x="140" y="205.5" font-size="12.5" text-anchor="end" fill="#efefef" font-weight="600">Tatar</text>
+<path d="M150.0 193.0h184.8a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-184.8z" fill="#338ced"><title>Tatar: +75%</title></path>
+<text x="344.8" y="205.5" font-size="12" text-anchor="start" fill="#efefef" font-weight="600">+75%</text>
+<text x="140" y="231.5" font-size="12.5" text-anchor="end" fill="#efefef" font-weight="600">Bashkir</text>
+<path d="M150.0 219.0h183.7a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-183.7z" fill="#338ced"><title>Bashkir: +74%</title></path>
+<text x="343.7" y="231.5" font-size="12" text-anchor="start" fill="#efefef" font-weight="600">+74%</text>
+<text x="140" y="257.5" font-size="12.5" text-anchor="end" fill="#efefef" font-weight="600">Azerbaijani</text>
+<path d="M150.0 245.0h175.9a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-175.9z" fill="#338ced"><title>Azerbaijani: +71%</title></path>
+<text x="335.9" y="257.5" font-size="12" text-anchor="start" fill="#efefef" font-weight="600">+71%</text>
+<text x="140" y="283.5" font-size="12.5" text-anchor="end" fill="#efefef" font-weight="600">Crimean Tatar</text>
+<path d="M150.0 271.0h175.5a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-175.5z" fill="#338ced"><title>Crimean Tatar: +71%</title></path>
+<text x="335.5" y="283.5" font-size="12" text-anchor="start" fill="#efefef" font-weight="600">+71%</text>
+<text x="140" y="309.5" font-size="12.5" text-anchor="end" fill="#efefef" font-weight="600">Kyrgyz</text>
+<path d="M150.0 297.0h166.2a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-166.2z" fill="#338ced"><title>Kyrgyz: +67%</title></path>
+<text x="326.2" y="309.5" font-size="12" text-anchor="start" fill="#efefef" font-weight="600">+67%</text>
+<text x="140" y="335.5" font-size="12.5" text-anchor="end" fill="#efefef" font-weight="600">Turkmen</text>
+<path d="M150.0 323.0h164.7a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-164.7z" fill="#338ced"><title>Turkmen: +67%</title></path>
+<text x="324.7" y="335.5" font-size="12" text-anchor="start" fill="#efefef" font-weight="600">+67%</text>
+<text x="140" y="361.5" font-size="12.5" text-anchor="end" fill="#efefef">Japanese</text>
+<path d="M150.0 349.0h162.3a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-162.3z" fill="#5e5e5e"><title>Japanese: +66%</title></path>
+<text x="322.3" y="361.5" font-size="12" text-anchor="start" fill="#efefef">+66%</text>
+<text x="140" y="387.5" font-size="12.5" text-anchor="end" fill="#efefef">Polish</text>
+<path d="M150.0 375.0h157.1a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-157.1z" fill="#5e5e5e"><title>Polish: +64%</title></path>
+<text x="317.1" y="387.5" font-size="12" text-anchor="start" fill="#efefef">+64%</text>
+<text x="140" y="413.5" font-size="12.5" text-anchor="end" fill="#efefef" font-weight="600">Kazakh</text>
+<path d="M150.0 401.0h142.8a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-142.8z" fill="#338ced"><title>Kazakh: +58%</title></path>
+<text x="302.8" y="413.5" font-size="12" text-anchor="start" fill="#efefef" font-weight="600">+58%</text>
+<text x="140" y="439.5" font-size="12.5" text-anchor="end" fill="#efefef">Hindi</text>
+<path d="M150.0 427.0h137.6a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-137.6z" fill="#5e5e5e"><title>Hindi: +56%</title></path>
+<text x="297.6" y="439.5" font-size="12" text-anchor="start" fill="#efefef">+56%</text>
+<text x="140" y="465.5" font-size="12.5" text-anchor="end" fill="#efefef">Finnish</text>
+<path d="M150.0 453.0h137.2a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-137.2z" fill="#5e5e5e"><title>Finnish: +56%</title></path>
+<text x="297.2" y="465.5" font-size="12" text-anchor="start" fill="#efefef">+56%</text>
+<text x="140" y="491.5" font-size="12.5" text-anchor="end" fill="#efefef">Korean</text>
+<path d="M150.0 479.0h114.8a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-114.8z" fill="#5e5e5e"><title>Korean: +47%</title></path>
+<text x="274.8" y="491.5" font-size="12" text-anchor="start" fill="#efefef">+47%</text>
+<text x="140" y="517.5" font-size="12.5" text-anchor="end" fill="#efefef">Italian</text>
+<path d="M150.0 505.0h114.8a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-114.8z" fill="#5e5e5e"><title>Italian: +47%</title></path>
+<text x="274.8" y="517.5" font-size="12" text-anchor="start" fill="#efefef">+47%</text>
+<text x="140" y="543.5" font-size="12.5" text-anchor="end" fill="#efefef" font-weight="600">Turkish</text>
+<path d="M150.0 531.0h103.6a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-103.6z" fill="#338ced"><title>Turkish: +43%</title></path>
+<text x="263.6" y="543.5" font-size="12" text-anchor="start" fill="#efefef" font-weight="600">+43%</text>
+<text x="140" y="569.5" font-size="12.5" text-anchor="end" fill="#efefef">Russian</text>
+<path d="M150.0 557.0h101.5a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-101.5z" fill="#5e5e5e"><title>Russian: +42%</title></path>
+<text x="261.5" y="569.5" font-size="12" text-anchor="start" fill="#efefef">+42%</text>
+<text x="140" y="595.5" font-size="12.5" text-anchor="end" fill="#efefef">Arabic</text>
+<path d="M150.0 583.0h89.7a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-89.7z" fill="#5e5e5e"><title>Arabic: +37%</title></path>
+<text x="249.7" y="595.5" font-size="12" text-anchor="start" fill="#efefef">+37%</text>
+<text x="140" y="621.5" font-size="12.5" text-anchor="end" fill="#efefef">French</text>
+<path d="M150.0 609.0h89.3a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-89.3z" fill="#5e5e5e"><title>French: +37%</title></path>
+<text x="249.3" y="621.5" font-size="12" text-anchor="start" fill="#efefef">+37%</text>
+<text x="140" y="647.5" font-size="12.5" text-anchor="end" fill="#efefef">Spanish</text>
+<path d="M150.0 635.0h76.2a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-76.2z" fill="#5e5e5e"><title>Spanish: +32%</title></path>
+<text x="236.2" y="647.5" font-size="12" text-anchor="start" fill="#efefef">+32%</text>
+<text x="140" y="673.5" font-size="12.5" text-anchor="end" fill="#efefef">German</text>
+<path d="M150.0 661.0h73.9a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-73.9z" fill="#5e5e5e"><title>German: +31%</title></path>
+<text x="233.9" y="673.5" font-size="12" text-anchor="start" fill="#efefef">+31%</text>
+<text x="140" y="699.5" font-size="12.5" text-anchor="end" fill="#efefef">Dutch</text>
+<path d="M150.0 687.0h58.0a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-58.0z" fill="#5e5e5e"><title>Dutch: +25%</title></path>
+<text x="218.0" y="699.5" font-size="12" text-anchor="start" fill="#efefef">+25%</text>
+<text x="140" y="725.5" font-size="12.5" text-anchor="end" fill="#efefef">Chinese</text>
+<path d="M150.0 713.0h57.7a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-57.7z" fill="#5e5e5e"><title>Chinese: +24%</title></path>
+<text x="217.7" y="725.5" font-size="12" text-anchor="start" fill="#efefef">+24%</text>
+<text x="140" y="751.5" font-size="12.5" text-anchor="end" fill="#efefef">Portuguese</text>
+<path d="M150.0 739.0h52.2a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-52.2z" fill="#5e5e5e"><title>Portuguese: +22%</title></path>
+<text x="212.2" y="751.5" font-size="12" text-anchor="start" fill="#efefef">+22%</text>
+</svg>
