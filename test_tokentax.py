@@ -35,7 +35,7 @@ def fake_counter(model):
         return boom
     if model["source"] == "bad file":
         raise ValueError("expected value at line 1 column 1")
-    raise tt.Unavailable("no key")
+    raise tt.Unavailable("not installed")
 
 
 def measure(models=MODELS, old=None, corpora=CORPORA):
@@ -113,14 +113,14 @@ class MeasureTest(unittest.TestCase):
 
     def test_unavailable_keeps_old_numbers(self):
         old = measure()
-        old["tokens"]["claude"] = {"flores": {"eng_Latn": [10], "tur_Latn": [14]}}
-        old["counted_on"]["claude"] = "2026-01-01"
-        extra = MODELS + [{"id": "claude", "label": "Claude", "kind": "fake", "source": "none"},
-                          {"id": "gemini", "label": "Gemini", "kind": "fake", "source": "none"}]
+        old["tokens"]["kept"] = {"flores": {"eng_Latn": [10], "tur_Latn": [14]}}
+        old["counted_on"]["kept"] = "2026-01-01"
+        extra = MODELS + [{"id": "kept", "label": "Kept", "kind": "fake", "source": "none"},
+                          {"id": "new", "label": "New", "kind": "fake", "source": "none"}]
         res = measure(extra, old)
-        self.assertEqual(res["tokens"]["claude"]["flores"]["tur_Latn"], [14])
-        self.assertEqual(res["counted_on"]["claude"], "2026-01-01")
-        self.assertNotIn("gemini", res["tokens"])
+        self.assertEqual(res["tokens"]["kept"]["flores"]["tur_Latn"], [14])
+        self.assertEqual(res["counted_on"]["kept"], "2026-01-01")
+        self.assertNotIn("new", res["tokens"])
 
     def test_old_numbers_on_other_texts_are_dropped(self):
         old = measure()
@@ -155,22 +155,7 @@ class MeasureTest(unittest.TestCase):
                 count = tt.counter({"kind": "hf", "source": "x/y"})
             self.assertEqual(count("ev ev araba"), 3)
 
-    def test_api_counters(self):
-        fake = mock.MagicMock()
-        fake.Anthropic.return_value.messages.count_tokens.return_value.input_tokens = 7
-        with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "x"}), \
-                mock.patch.dict("sys.modules", {"anthropic": fake}):
-            self.assertEqual(tt.counter({"kind": "anthropic", "source": "m"})("merhaba"), 7)
-        reply = io.BytesIO(b'{"totalTokens": 5}')
-        with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "x"}), \
-                mock.patch.object(tt.urllib.request, "urlopen", return_value=reply):
-            self.assertEqual(tt.counter({"kind": "gemini", "source": "m"})("merhaba"), 5)
-
     def test_missing_pieces(self):
-        with mock.patch.dict(os.environ, {}, clear=True):
-            for kind in ("anthropic", "gemini"):
-                with self.assertRaises(tt.Unavailable):
-                    tt.counter({"kind": kind, "source": "m"})
         try:
             import tokenizers  # noqa: F401
         except ImportError:
@@ -205,9 +190,9 @@ class ReportTest(unittest.TestCase):
 
     def test_unmeasured_models_are_left_out(self):
         res = measure()
-        extra = MODELS + [{"id": "claude", "label": "Claude", "kind": "fake", "source": "none"}]
+        extra = MODELS + [{"id": "new", "label": "New", "kind": "fake", "source": "none"}]
         with small_languages():
-            self.assertNotIn("Claude", tt.turkic_table(res, extra, "flores"))
+            self.assertNotIn("New", tt.turkic_table(res, extra, "flores"))
         with self.assertRaises(ValueError):
             tt.blocks({"tokens": {}}, MODELS)
 

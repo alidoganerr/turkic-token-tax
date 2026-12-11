@@ -2,7 +2,7 @@
 
 [![test](https://github.com/alidoganerr/turkic-token-tax/actions/workflows/test.yml/badge.svg)](https://github.com/alidoganerr/turkic-token-tax/actions/workflows/test.yml)
 
-Language models read and write text in tokens, and API prices, context windows and output speed all follow the token count. The same content takes more tokens in some languages than in English. This repo measures how many more for Turkish and the ten other Turkic languages in FLORES-200, on ten open tokenizers. Claude and Gemini can be added with an API key.
+Language models read and write text in tokens, and API prices, context windows and output speed all follow the token count. The same content takes more tokens in some languages than in English. This repo measures how many more for Turkish and the ten other Turkic languages in FLORES-200, on ten open tokenizers.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="results/languages-dark.svg">
@@ -94,7 +94,7 @@ For Turkish there is a third text, short everyday sentences from Tatoeba. On eve
 | Kumru | [vngrs-ai/Kumru-2B](https://huggingface.co/vngrs-ai/Kumru-2B) | Kumru, a Turkish model by VNGRS |
 | Cosmos | [ytu-ce-cosmos/turkish-gpt2-large](https://huggingface.co/ytu-ce-cosmos/turkish-gpt2-large) | Turkish GPT-2 by YTU COSMOS |
 
-The Gemma, Llama and Mistral files come from the unsloth copies on Hugging Face, which can be downloaded without signing in. All of them are listed in `models.json`. To add another open model, add a line with its Hugging Face repo; the repo needs a `tokenizer.json`. Fine-tunes usually keep the tokenizer of their base model, so check whether yours is already covered.
+The Gemma, Llama and Mistral files come from the unsloth copies on Hugging Face, which can be downloaded without signing in. Claude and Gemini are not included: their tokenizers are not public and can only be counted through their APIs. All the tokenizers are listed in `models.json`. To add another open model, add a line with its Hugging Face repo; the repo needs a `tokenizer.json`. Fine-tunes usually keep the tokenizer of their base model, so check whether yours is already covered.
 
 ## Your own text
 
@@ -114,7 +114,7 @@ Llama 3                         10             7      1.43
 ...
 ```
 
-With one file it prints only the counts. Tokenizers that can't run, such as Claude without a key, are listed as skipped.
+With one file it prints only the counts. Tokenizers that can't run, such as one whose file hasn't been fetched yet, are listed as skipped.
 
 ## Running it
 
@@ -128,16 +128,6 @@ python tokentax.py report    # prints the tables, writes the charts
 ```
 
 `report --readme` also puts the tables into this file.
-
-### Claude and Gemini
-
-Their tokenizers are not public, so they are counted through the token counting endpoints of their APIs, which are free to call but need a key. For Claude, `pip install anthropic` and set `ANTHROPIC_API_KEY`. For Gemini set `GEMINI_API_KEY`. Then:
-
-```
-python tokentax.py run --only claude,gemini
-```
-
-The other tokenizers keep the numbers already in `results.json`, so this only adds two columns. It takes about a thousand requests per model. The model names are in `models.json`; change them if a model has been retired. Each request adds a few tokens of message framing, which is too small to matter for 50 sentences but shows up if you `count` a single sentence.
 
 ## How it is measured
 

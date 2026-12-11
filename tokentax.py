@@ -14,8 +14,6 @@ import os
 import random
 import sys
 import tarfile
-import time
-import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
@@ -181,7 +179,7 @@ def tokenizer_path(source):
 
 
 class Unavailable(Exception):
-    """This tokenizer can't be used here: a missing package, file or API key."""
+    """This tokenizer can't be used here: a missing package or file."""
 
 
 def counter(model):
@@ -204,46 +202,6 @@ def counter(model):
             raise Unavailable("run `python tokentax.py fetch` first")
         tok = Tokenizer.from_file(path)
         return lambda text: len(tok.encode(text, add_special_tokens=False).ids)
-    if kind == "anthropic":
-        if not (os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN")):
-            raise Unavailable("set ANTHROPIC_API_KEY")
-        try:
-            import anthropic
-        except ImportError:
-            raise Unavailable("pip install anthropic")
-        client = anthropic.Anthropic()
-
-        def count_claude(text):
-            resp = client.messages.count_tokens(
-                model=source, messages=[{"role": "user", "content": text}])
-            return resp.input_tokens
-        return count_claude
-    if kind == "gemini":
-        key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
-        if not key:
-            raise Unavailable("set GEMINI_API_KEY")
-        url = "https://generativelanguage.googleapis.com/v1beta/models/%s:countTokens" % source
-
-        def count_gemini(text):
-            body = json.dumps({"contents": [{"parts": [{"text": text}]}]}).encode("utf-8")
-            for attempt in range(6):
-                req = urllib.request.Request(url, data=body, headers={
-                    "Content-Type": "application/json", "x-goog-api-key": key})
-                wait = min(60, 2 ** (attempt + 1))
-                try:
-                    with urllib.request.urlopen(req, timeout=120) as r:
-                        return json.load(r)["totalTokens"]
-                except urllib.error.HTTPError as exc:
-                    if exc.code not in (429, 500, 503) or attempt == 5:
-                        detail = exc.read().decode("utf-8", "replace")[:300]
-                        raise RuntimeError("Gemini API %d: %s" % (exc.code, detail))
-                    after = exc.headers.get("Retry-After", "")
-                    wait = int(after) if after.isdigit() else wait
-                except (urllib.error.URLError, TimeoutError):
-                    if attempt == 5:
-                        raise
-                time.sleep(wait)
-        return count_gemini
     raise ValueError("unknown tokenizer kind %r" % kind)
 
 
@@ -298,7 +256,7 @@ def measure(corpora, models, old=None, log=sys.stderr):
             counted = {
                 corpus: {code: [count(p) for p in pieces[corpus, code]] for code in langs}
                 for corpus, langs in corpora.items()}
-        except Exception as exc:       # an API error must not lose the other tokenizers
+        except Exception as exc:       # one failing tokenizer must not lose the others
             print("%-12s failed: %s" % (m["id"], first_line(exc)), file=log)
             continue
         res["tokens"][m["id"]] = counted
