@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 364" width="720" height="364" role="img" aria-label="Extra tokens for Turkish compared with English, by tokenizer" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 416" width="720" height="416" role="img" aria-label="Extra tokens for Turkish compared with English, by tokenizer" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <text x="0" y="18" font-size="15" font-weight="600" fill="#191919">Extra tokens for Turkish compared with English, by tokenizer</text>
 <text x="0" y="38" font-size="12" fill="#666666">The same 1,012 FLORES-200 sentences in Turkish and in English</text>
-<line x1="150.0" y1="54" x2="150.0" y2="318" stroke="#e3e3e3" stroke-width="1"/>
-<text x="150.0" y="334" font-size="11" text-anchor="middle" fill="#666666">-50%</text>
-<line x1="222.3" y1="54" x2="222.3" y2="318" stroke="#e3e3e3" stroke-width="1"/>
-<text x="222.3" y="334" font-size="11" text-anchor="middle" fill="#666666">-25%</text>
-<line x1="294.6" y1="54" x2="294.6" y2="318" stroke="#e3e3e3" stroke-width="1"/>
-<text x="294.6" y="334" font-size="11" text-anchor="middle" fill="#666666">same as English</text>
-<line x1="366.9" y1="54" x2="366.9" y2="318" stroke="#e3e3e3" stroke-width="1"/>
-<text x="366.9" y="334" font-size="11" text-anchor="middle" fill="#666666">+25%</text>
-<line x1="439.1" y1="54" x2="439.1" y2="318" stroke="#e3e3e3" stroke-width="1"/>
-<text x="439.1" y="334" font-size="11" text-anchor="middle" fill="#666666">+50%</text>
-<line x1="511.4" y1="54" x2="511.4" y2="318" stroke="#e3e3e3" stroke-width="1"/>
-<text x="511.4" y="334" font-size="11" text-anchor="middle" fill="#666666">+75%</text>
-<line x1="583.7" y1="54" x2="583.7" y2="318" stroke="#e3e3e3" stroke-width="1"/>
-<text x="583.7" y="334" font-size="11" text-anchor="middle" fill="#666666">+100%</text>
-<line x1="656.0" y1="54" x2="656.0" y2="318" stroke="#e3e3e3" stroke-width="1"/>
-<text x="656.0" y="334" font-size="11" text-anchor="middle" fill="#666666">+125%</text>
+<line x1="150.0" y1="54" x2="150.0" y2="370" stroke="#e3e3e3" stroke-width="1"/>
+<text x="150.0" y="386" font-size="11" text-anchor="middle" fill="#666666">-50%</text>
+<line x1="222.3" y1="54" x2="222.3" y2="370" stroke="#e3e3e3" stroke-width="1"/>
+<text x="222.3" y="386" font-size="11" text-anchor="middle" fill="#666666">-25%</text>
+<line x1="294.6" y1="54" x2="294.6" y2="370" stroke="#e3e3e3" stroke-width="1"/>
+<text x="294.6" y="386" font-size="11" text-anchor="middle" fill="#666666">same as English</text>
+<line x1="366.9" y1="54" x2="366.9" y2="370" stroke="#e3e3e3" stroke-width="1"/>
+<text x="366.9" y="386" font-size="11" text-anchor="middle" fill="#666666">+25%</text>
+<line x1="439.1" y1="54" x2="439.1" y2="370" stroke="#e3e3e3" stroke-width="1"/>
+<text x="439.1" y="386" font-size="11" text-anchor="middle" fill="#666666">+50%</text>
+<line x1="511.4" y1="54" x2="511.4" y2="370" stroke="#e3e3e3" stroke-width="1"/>
+<text x="511.4" y="386" font-size="11" text-anchor="middle" fill="#666666">+75%</text>
+<line x1="583.7" y1="54" x2="583.7" y2="370" stroke="#e3e3e3" stroke-width="1"/>
+<text x="583.7" y="386" font-size="11" text-anchor="middle" fill="#666666">+100%</text>
+<line x1="656.0" y1="54" x2="656.0" y2="370" stroke="#e3e3e3" stroke-width="1"/>
+<text x="656.0" y="386" font-size="11" text-anchor="middle" fill="#666666">+125%</text>
 <text x="140" y="75.5" font-size="12.5" text-anchor="end" fill="#191919">DeepSeek-V3</text>
 <path d="M294.6 63.0h297.2a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-297.2z" fill="#257de0"><title>DeepSeek-V3: +104%</title></path>
 <text x="601.8" y="75.5" font-size="12" text-anchor="start" fill="#191919">+104%</text>
@@ -41,10 +41,16 @@
 <text x="140" y="257.5" font-size="12.5" text-anchor="end" fill="#191919">Gemma 3</text>
 <path d="M294.6 245.0h101.3a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-101.3z" fill="#257de0"><title>Gemma 3: +36%</title></path>
 <text x="405.8" y="257.5" font-size="12" text-anchor="start" fill="#191919">+36%</text>
-<text x="140" y="283.5" font-size="12.5" text-anchor="end" fill="#191919">Kumru</text>
-<path d="M294.6 271.0h-102.7a4 4 0 0 0 -4 4v8.0a4 4 0 0 0 4 4h102.7z" fill="#257de0"><title>Kumru: -37%</title></path>
-<text x="181.9" y="283.5" font-size="12" text-anchor="end" fill="#191919">-37%</text>
-<text x="140" y="309.5" font-size="12.5" text-anchor="end" fill="#191919">Cosmos</text>
-<path d="M294.6 297.0h-105.9a4 4 0 0 0 -4 4v8.0a4 4 0 0 0 4 4h105.9z" fill="#257de0"><title>Cosmos: -38%</title></path>
-<text x="178.7" y="309.5" font-size="12" text-anchor="end" fill="#191919">-38%</text>
+<text x="140" y="283.5" font-size="12.5" text-anchor="end" fill="#191919">Turkcell</text>
+<path d="M294.6 271.0h5.3a4 4 0 0 1 4 4v8.0a4 4 0 0 1 -4 4h-5.3z" fill="#257de0"><title>Turkcell: +3%</title></path>
+<text x="309.8" y="283.5" font-size="12" text-anchor="start" fill="#191919">+3%</text>
+<text x="140" y="309.5" font-size="12.5" text-anchor="end" fill="#191919">Kumru</text>
+<path d="M294.6 297.0h-102.7a4 4 0 0 0 -4 4v8.0a4 4 0 0 0 4 4h102.7z" fill="#257de0"><title>Kumru: -37%</title></path>
+<text x="181.9" y="309.5" font-size="12" text-anchor="end" fill="#191919">-37%</text>
+<text x="140" y="335.5" font-size="12.5" text-anchor="end" fill="#191919">Cosmos</text>
+<path d="M294.6 323.0h-105.9a4 4 0 0 0 -4 4v8.0a4 4 0 0 0 4 4h105.9z" fill="#257de0"><title>Cosmos: -38%</title></path>
+<text x="178.7" y="335.5" font-size="12" text-anchor="end" fill="#191919">-38%</text>
+<text x="140" y="361.5" font-size="12.5" text-anchor="end" fill="#191919">Kanarya</text>
+<path d="M294.6 349.0h-119.5a4 4 0 0 0 -4 4v8.0a4 4 0 0 0 4 4h119.5z" fill="#257de0"><title>Kanarya: -43%</title></path>
+<text x="165.1" y="361.5" font-size="12" text-anchor="end" fill="#191919">-43%</text>
 </svg>

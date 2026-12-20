@@ -155,6 +155,31 @@ class MeasureTest(unittest.TestCase):
                 count = tt.counter({"kind": "hf", "source": "x/y"})
             self.assertEqual(count("ev ev araba"), 3)
 
+    def test_file_padding_is_ignored(self):
+        # some tokenizer.json files ship with padding or truncation turned on,
+        # which would pad every piece to a fixed length or cut it short
+        try:
+            from tokenizers import Tokenizer, models, pre_tokenizers
+        except ImportError:
+            self.skipTest("tokenizers is not installed")
+        with tempfile.TemporaryDirectory() as d:
+            tok = Tokenizer(models.WordLevel({"[UNK]": 0, "ev": 1}, unk_token="[UNK]"))
+            tok.pre_tokenizer = pre_tokenizers.Whitespace()
+            path = os.path.join(d, "tok.json")
+            tok.save(path)
+            with open(path, encoding="utf-8") as f:
+                data = json.load(f)
+            # written the way Kanarya's tokenizer.json has them
+            data["padding"] = {"strategy": {"Fixed": 64}, "direction": "Right", "pad_to_multiple_of": None,
+                               "pad_id": 0, "pad_type_id": 0, "pad_token": "[UNK]"}
+            data["truncation"] = {"direction": "Right", "max_length": 2, "strategy": "LongestFirst",
+                                  "stride": 0}
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump(data, f)
+            with mock.patch.object(tt, "tokenizer_path", lambda source: path):
+                count = tt.counter({"kind": "hf", "source": "x/y"})
+            self.assertEqual(count("ev ev araba"), 3)
+
     def test_missing_pieces(self):
         try:
             import tokenizers  # noqa: F401

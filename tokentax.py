@@ -201,6 +201,14 @@ def counter(model):
         if not os.path.exists(path):
             raise Unavailable("run `python tokentax.py fetch` first")
         tok = Tokenizer.from_file(path)
+        # some files come with padding or truncation switched on (Kanarya pads
+        # everything to 2048), which would change the count
+        if hasattr(tok, "compile"):         # tokenizers 1.0 encodes through a compiled copy
+            enc = tok.compile()
+            return lambda text: len(enc.encode(text, add_special_tokens=False,
+                                               padding=None, truncation=None).ids)
+        tok.no_padding()
+        tok.no_truncation()
         return lambda text: len(tok.encode(text, add_special_tokens=False).ids)
     raise ValueError("unknown tokenizer kind %r" % kind)
 

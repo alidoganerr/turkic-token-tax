@@ -8,5 +8,7 @@
   {"id": "mistral", "label": "Mistral", "kind": "hf", "source": "unsloth/Mistral-Small-3.2-24B-Instruct-2506"},
   {"id": "glm", "label": "GLM-4.6", "kind": "hf", "source": "zai-org/GLM-4.6"},
   {"id": "kumru", "label": "Kumru", "kind": "hf", "source": "vngrs-ai/Kumru-2B", "turkish_only": true},
-  {"id": "cosmos", "label": "Cosmos", "kind": "hf", "source": "ytu-ce-cosmos/turkish-gpt2-large", "turkish_only": true}
+  {"id": "cosmos", "label": "Cosmos", "kind": "hf", "source": "ytu-ce-cosmos/turkish-gpt2-large", "turkish_only": true},
+  {"id": "kanarya", "label": "Kanarya", "kind": "hf", "source": "asafaya/kanarya-2b", "turkish_only": true},
+  {"id": "turkcell", "label": "Turkcell", "kind": "hf", "source": "TURKCELL/Turkcell-LLM-7b-v1", "turkish_only": true}
 ]
